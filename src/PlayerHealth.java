@@ -24,6 +24,10 @@ class Player{
         this.health = newHealth;
     }
 
+    void heal(int amountOfRecovery){
+        setHealth(health + amountOfRecovery);
+    }
+
 }
 
 public class PlayerHealth {
@@ -31,8 +35,9 @@ public class PlayerHealth {
         Player player1 = new Player("CR7", 999);
         player1.setHealth(997);
         player1.setHealth(100000);
-        System.out.println("name: "+ player1.name);
-        System.out.println("health: "+ player1.health);
+        player1.heal(3);
+        System.out.println("name: "+ player1.getName());
+        System.out.println("health: "+ player1.getHealth());
 
     }
 
